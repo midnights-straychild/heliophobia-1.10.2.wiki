@@ -1,4 +1,6 @@
-Stand 0.0.1.3
+**Stand 0.0.1.3**
+
+_Links und Permissions folgen._
 
 ActuallyAdditions-r58
 
@@ -175,5 +177,3 @@ terraqueous.0-1.2.2
 valkyrielib-0.10.2
 
 worldedit-forge-6.1.3-dist
-
-Links und Permissions folgen.
